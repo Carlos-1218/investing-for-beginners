@@ -1,0 +1,9 @@
+{
+  "name": "investing-for-beginners",
+  "version": "1.0.0",
+  "description": "Chinese-language investing guide for US stocks, ETFs, options, crypto, risk management, and financial terminology",
+  "keywords": ["investing", "stocks", "options", "crypto", "中国投资入门"],
+  "homepage": "https://github.com/xuchonglang/investing-for-beginners",
+  "license": "Proprietary",
+  "skills": ["./.agents/skills"]
+}
